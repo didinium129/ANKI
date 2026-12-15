@@ -1,0 +1,55 @@
+{{#Question}}
+<section class="rounds" id="rounds-front">
+  <header>Rounds <span>{{#Topic}}{{Topic}}{{/Topic}}{{^Topic}}Recall{{/Topic}}</span></header>
+  <div class="stem">{{Question}}</div>
+  {{#Hint}}<details><summary>Show hint</summary>{{Hint}}</details>{{/Hint}}
+  {{#A}}
+  <div class="options">
+    <button type="button" data-key="A"><b>A</b><span>{{A}}</span></button>
+    {{#B}}<button type="button" data-key="B"><b>B</b><span>{{B}}</span></button>{{/B}}
+    {{#C}}<button type="button" data-key="C"><b>C</b><span>{{C}}</span></button>{{/C}}
+    {{#D}}<button type="button" data-key="D"><b>D</b><span>{{D}}</span></button>{{/D}}
+  </div>
+  <span hidden class="key">{{text:Answer}}</span>
+  <button type="button" class="check" hidden disabled>Check choice</button>
+  {{/A}}
+  <footer aria-live="polite">Think of your answer, then use Show Answer.</footer>
+</section>
+<script>
+(function () {
+  var root = document.getElementById("rounds-front");
+  var check = root.querySelector(".check");
+  if (!check) return;
+  var key = root.querySelector(".key").textContent.trim().toUpperCase();
+  var choices = root.querySelectorAll("[data-key]");
+  var selected, correct;
+  var note = root.querySelector("footer");
+  choices.forEach(function (option) {
+    if (option.dataset.key === key) correct = option;
+  });
+  if (!correct || choices.length < 2) {
+    note.textContent = "Check the note. Fill A and B and use one available letter in Answer.";
+    return;
+  }
+  check.hidden = false;
+  note.textContent = "Choose one option. You can change it before checking.";
+  choices.forEach(function (option) {
+    option.setAttribute("aria-pressed", "false");
+    option.onclick = function () {
+      if (selected) selected.setAttribute("aria-pressed", "false");
+      selected = option;
+      selected.setAttribute("aria-pressed", "true");
+      check.disabled = false;
+    };
+  });
+  check.onclick = function () {
+    if (!selected) return;
+    choices.forEach(function (option) { option.disabled = true; });
+    correct.classList.add("right");
+    if (selected !== correct) selected.classList.add("wrong");
+    check.hidden = true;
+    note.textContent = (selected === correct ? "Correct! " : "You chose " + selected.dataset.key + ". Correct answer is " + key + ". ") + "Use Show Answer for the explanation.";
+  };
+})();
+</script>
+{{/Question}}

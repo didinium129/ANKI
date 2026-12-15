@@ -1,0 +1,57 @@
+.card {
+  --paper:#fff; --ink:#172d40; --muted:#506578; --edge:#d9e3ea;
+  --accent:#11685d; --pale:#e3f6ef; --red:#a32e36; --rose:#fff0ef;
+  background:#f3f6f9; color:var(--ink); margin:0; padding:16px;
+  font:18px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+.card.nightMode, .nightMode .card, .card.night_mode, .night_mode .card {
+  --paper:#192632; --ink:#edf4fa; --muted:#b3c4d3; --edge:#405362;
+  --accent:#83e2c9; --pale:#163e37; --red:#ffaba9; --rose:#48292e;
+  background:#101a23; color:var(--ink);
+}
+.rounds {
+  max-width:640px; margin:12px auto; padding:clamp(16px,4vw,32px);
+  border:1px solid var(--edge); border-radius:20px; text-align:left;
+  background:var(--paper); overflow-wrap:anywhere; box-shadow:0 8px 30px #12294309;
+}
+.rounds header, .rounds small {
+  display:block; color:var(--accent); font-size:13px; font-weight:750;
+  text-transform:uppercase; letter-spacing:1.6px;
+}
+.rounds header {display:flex; align-items:center; justify-content:space-between; gap:12px}
+.rounds header span {color:var(--muted); letter-spacing:.4px; text-align:right}
+.rounds .stem {font-size:1.16em; line-height:1.45; font-weight:600; margin:20px 0}
+.rounds details {margin:14px 0; font-size:.94em}
+.rounds summary {cursor:pointer; font-weight:600; color:var(--accent); padding:8px 0}
+.rounds button {cursor:pointer; font:inherit; color:inherit; appearance:none}
+.rounds [data-key] {
+  display:flex; gap:12px; align-items:center; width:100%; box-sizing:border-box;
+  text-align:left; padding:12px; margin:9px 0; background:var(--paper);
+  border:1.5px solid var(--edge); border-radius:12px;
+}
+.rounds [data-key] b:first-child {
+  flex:none; width:28px; line-height:28px; text-align:center;
+  font-size:15px; border-radius:8px; background:var(--edge);
+}
+.rounds [data-key] span {min-width:0}
+.rounds [aria-pressed=true], .rounds .right, .rounds .solution {
+  background:var(--pale); border-color:var(--accent); color:var(--accent);
+}
+.rounds .wrong {background:var(--rose); border-color:var(--red); color:var(--red)}
+.rounds .check {
+  width:100%; background:var(--accent); color:var(--paper); border:0;
+  border-radius:12px; padding:13px; font-weight:650; margin-top:8px;
+}
+.rounds [hidden] {display:none!important}
+.rounds button:disabled {cursor:default; opacity:1}
+.rounds .check:disabled {opacity:.55}
+.rounds footer {color:var(--muted); font-size:15px; margin-top:16px}
+.rounds .solution {padding:16px; border-radius:12px; font-size:1.1em; font-weight:650}
+.rounds small {margin-bottom:6px}
+.rounds .why {margin-top:20px}
+.rounds img {max-width:100%; height:auto}
+.rounds a {color:var(--accent)}
+@media (max-width:480px) {
+  .card {padding:6px; font-size:17px}
+  .rounds {margin:4px auto}
+}
