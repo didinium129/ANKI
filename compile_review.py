@@ -21,6 +21,24 @@ COMPACT = """
 .rounds .options kbd { display:none !important; }
 """
 
+# Preserve existing Anki note identities for stems revised to use EXCEPT.
+ORIGINAL_STEMS = {
+    'all of the following can cause predominantly distributive shock except which condition?':
+        'which of the following is the exception among causes of predominantly distributive shock?',
+    'the original qsofa bedside criteria include all of the following except which variable?':
+        'which variable is absent from the three original qsofa bedside criteria?',
+    'typical findings in a superficial partial-thickness burn include all except which feature?':
+        'which finding is the exception among features of a superficial partial-thickness burn?',
+    'features of a classic direct inguinal hernia include all except which finding?':
+        'which feature is the exception for a classic direct inguinal hernia?',
+    'the classic borchardt triad of acute gastric volvulus includes all except which finding?':
+        'which finding is the exception in the classic borchardt triad of acute gastric volvulus?',
+    'features of typical uncomplicated focal nodular hyperplasia include all except which finding?':
+        'which finding is the exception among typical features of uncomplicated focal nodular hyperplasia of the liver?',
+    'diagnostic criteria for acute pancreatitis include all except which finding?':
+        'which is the exception among the three standard criteria used to diagnose acute pancreatitis?',
+}
+
 def normalize(text):
     return " ".join(unicodedata.normalize("NFKC", text).casefold().split())
 
@@ -52,7 +70,8 @@ def questions(directory):
                 raise ValueError(f"{where} needs a single capital answer letter A–D")
             if len({normalize(v) for v in row[1:5]}) != 4:
                 raise ValueError(f"{where} contains repeated choices")
-            identity = normalize(row[0])
+            stem = normalize(row[0])
+            identity = ORIGINAL_STEMS.get(stem, stem)
             if identity in seen:
                 raise ValueError(f"{where} repeats the question in {seen[identity]}")
             seen[identity] = where
