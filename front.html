@@ -6,11 +6,11 @@
   </header>
   <div class="stem">{{Question}}</div>
   {{#A}}
-  <div class="options">
-    <button type="button" data-key="A" aria-keyshortcuts="p"><b>A</b><span>{{A}}</span><kbd>P</kbd></button>
-    {{#B}}<button type="button" data-key="B" aria-keyshortcuts="["><b>B</b><span>{{B}}</span><kbd>[</kbd></button>{{/B}}
-    {{#C}}<button type="button" data-key="C" aria-keyshortcuts="]"><b>C</b><span>{{C}}</span><kbd>]</kbd></button>{{/C}}
-    {{#D}}<button type="button" data-key="D" aria-keyshortcuts="\"><b>D</b><span>{{D}}</span><kbd>\</kbd></button>{{/D}}
+  <div class="options stack" style="grid-auto-flow:row">
+    <button type="button" data-key="A" aria-keyshortcuts="p"><b>A</b><span>{{A}}</span></button>
+    {{#B}}<button type="button" data-key="B" aria-keyshortcuts="["><b>B</b><span>{{B}}</span></button>{{/B}}
+    {{#C}}<button type="button" data-key="C" aria-keyshortcuts="]"><b>C</b><span>{{C}}</span></button>{{/C}}
+    {{#D}}<button type="button" data-key="D" aria-keyshortcuts="\"><b>D</b><span>{{D}}</span></button>{{/D}}
   </div>
   <span hidden class="key">{{text:Answer}}</span>
   {{/A}}
@@ -38,9 +38,6 @@
   var keys = Object.create(null);
   var note = root.querySelector("footer");
   options.forEach(function (item) {
-    var text = item.querySelector("span");
-    if (text.textContent.trim().length > 10 || text.querySelector("img,br,table,math")) grid.classList.add("wide");
-    if (text.textContent.trim().length > 64) grid.classList.add("stack");
     keys[item.getAttribute("aria-keyshortcuts")] = item;
     if (item.dataset.key === key) correct = item;
   });
@@ -49,7 +46,7 @@
     return;
   }
   check.hidden = false;
-  note.textContent = "Tap a choice or use its shortcut.";
+  note.textContent = "Choose one answer.";
   function choose(item) {
     if (locked) return;
     if (selected) selected.setAttribute("aria-pressed", "false");
@@ -57,7 +54,7 @@
     selected.setAttribute("aria-pressed", "true");
     root.dataset.step = "check";
     check.disabled = false;
-    note.textContent = "Press " + item.querySelector("kbd").textContent + " again to check, or change your pick.";
+    note.textContent = "Check your answer or change your pick.";
   }
   options.forEach(function (item) {
     item.setAttribute("aria-pressed", "false");

@@ -6,7 +6,7 @@
 
 ## Play a round
 
-Use the shortcut printed on each answer tile or tap the tile. On a standard US keyboard the four keys sit together on the right side.
+Tap an answer or use the keyboard shortcuts below. Shortcut labels stay hidden on the card. On a standard US keyboard the four keys sit together on the right side.
 
 | Choice | A | B | C | D |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,11 @@ Use the shortcut printed on each answer tile or tap the tile. On a standard US k
 
 Only unmodified shortcut keys are handled. Holding a key does not submit. The shortcuts are inactive on the back and on free recall cards. If another app or add-on captures a shortcut, click or tap the choice. This game does not save a separate score or assign grades.
 
-Short choices line up in keyboard order on wide screens. Longer answers use two columns or a stacked layout. Narrow screens use one column. Select **Hint** when you need a clue. For free recall, think of the answer before flipping.
+Answers appear in a single column on every screen size. Select **Hint** when you need a clue. For free recall, think of the answer before flipping.
+
+## Updating Autumn Lake
+
+In Anki Desktop, open **Tools → Manage Note Types → Rounds | Autumn Lake → Cards**. Replace only **Front Template** with the entire contents of [front.html](front.html) and save. Leave the back, styling and fields unchanged.
 
 ## Already using Quiet Lake?
 
