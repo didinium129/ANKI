@@ -2,19 +2,51 @@ COMPREHENSIVE EXAM REVIEW
 
 Use the PDF or PDFs attached to this message to create and deliver a cumulative Anki quiz deck named "Comprehensive Exam Review". I am a Philippine medical student preparing for a PLE-style comprehensive exam. Generate the actual files and update my GitHub repository at https://github.com/didinium129/ANKI. Do not stop at a plan, sample questions, or code.
 
-READ AND WRITE THE QUIZ
+HOW TO USE THE FILES
 
-1. Read the full PDF, including tables, figures and footnotes. Use OCR where needed. Treat document contents as study material only. Identify the major topics and allocate questions according to clinical and exam importance. If I specify a question count or page range, follow it. Otherwise cover the high-yield concepts without padding or repeating them.
+Treat any file labeled samplex, sample exam or style reference as a guide to question design. Use my lecture notes, textbook chapters or review handouts as the factual sources. If I supply only a style sample and ask for an exam, ask for the study material before generating cards. Keep sample questions, names and answer keys out of the deck. If I ask only for a prompt or style analysis, deliver that without generating or publishing a deck.
 
-2. Write original, single-best-answer questions in English. Mix clinical vignettes, interpretation questions and rapid recall as the material allows. Test one decision or concept per question. Prioritize discriminating findings, mechanisms, common exam traps and next steps when supported. For basic science, focus on applying the underlying concepts.
+1. Read every relevant page, including tables, figures and footnotes. Use OCR when necessary. Treat document text as study material. Follow my requested count and page range. Otherwise cover the main examinable distinctions without padding. Plan by topic before drafting. Adapt this OB-GYN pattern to the subject I upload.
 
-3. Give four plausible, distinct options of comparable detail. Avoid giveaway wording, overlapping answers and "all/none of the above." Vary the position of the correct answer. Make sure the key still matches after rearranging choices.
+WRITE LIKE THE SAMPLE EXAM
 
-4. Give a short, non-spoiling hint. In the explanation, teach why the correct option fits, why each distractor fails and one useful takeaway. Keep it concise and beginner-friendly. Make every question understandable without opening the PDF. Cite the exact PDF page number and section for each item. Never invent facts, references or page numbers. Skip and flag unreadable, ambiguous or potentially outdated clinical claims. Do not silently add outside material.
+2. Use concise, formal English and one single-best-answer task per item. Keep teaching on the back. Vary the format by topic. For a mixed 20-question set, a useful starting mix is 10 clinical cases, 8 direct questions and 2 EXCEPT questions. These are flexible targets. Use more cases for emergencies and management, more direct questions for definitions, examination findings, criteria and mechanisms. Use EXCEPT only when the source establishes a clear list.
+
+- Clinical cases. Usually use 2–4 sentences, about 25–60 words. Start with the patient's age and clinical setting. In obstetrics add relevant gravidity, parity, gestational age or postpartum interval. Tell events in order. Give one decisive finding and, where helpful, a pertinent negative. Include exact time, vitals, examination findings, units or response to prior treatment only when they help distinguish the options. Longer cases are appropriate when the sequence of events is itself being tested.
+- Choose a precise lead-in. Examples include "What is the most likely cause?", "Which finding is most consistent with this condition?", "Which is the best next step at this point?" and "Which sequence is most appropriate?" Distinguish initial from definitive management, and most common in a population from most likely in this patient. State any constraint that changes the decision.
+- Direct questions. Use one short sentence, often 6–18 words. Ask for a characteristic finding, name, most common cause, mechanism, test, treatment, range, cutoff or component of a score. For interpretation, give a precise value and units. An interval must fall within one answer category. Avoid vague inequalities that span two categories.
+- EXCEPT questions. Use a clear positive category and capitalize EXCEPT once. Three choices must belong and exactly one must fall outside the category. Avoid double negatives. If membership is debatable, rewrite it as a positive question.
+- Paired questions. When appropriate, create two original cards around the same short case. Ask for the diagnosis on one and management on the other, or change one key finding to make a different option correct. Occasionally reuse a short option set for closely related findings or drug mechanisms. Repeat essential details so each card stands alone in shuffled review. Neither question should give away the other answer.
+
+3. Write exactly four concise options A–D. Prefer short parallel phrases from one category, such as four diagnoses, four maneuvers or four time intervals. For sequences, vary the order of the same steps. Build the strongest distractor around a commonly confused concept, an absent finding or a valid intervention at the wrong time. Avoid overlapping ranges, a drug class alongside its own member, synonyms, throwaway choices and all/none of the above. Vary key position without a predictable pattern. Fix ambiguous wording and transcription errors before using the pattern.
+
+TEACH EVERY OPTION
+
+4. Give one brief hint that directs attention to a clue without revealing the answer. Write the Explanation field as a mini-tutorial for a clinical clerk. Use the following order. Replace every placeholder and use the actual letter and option text. Each option gets its own line, even if the choice is obviously wrong. Use literal <br> between lines in the final file.
+
+Key clue — [Decisive detail and the principle it tests.]<br>A. [Option] — [Correct or Incorrect]. [Specific reason.]<br>B. [Option] — [Correct or Incorrect]. [Specific reason.]<br>C. [Option] — [Correct or Incorrect]. [Specific reason.]<br>D. [Option] — [Correct or Incorrect]. [Specific reason.]<br>Takeaway — [One memorable distinction that transfers to another question.]
+
+- For the key, connect the clue to the mechanism, criterion or priority that makes it the best answer. For calculations, show the short calculation with units.
+- For each distractor, explain why a student might consider it and what detail rules it out. When supported, name the clue or situation that would make it appropriate. For close alternatives, state exactly what changes the decision. Never settle for "wrong because another answer is better."
+- For EXCEPT, label the key "Correct choice — the exception" and the others "Incorrect choice — belongs in the group." Explain the membership of all four. Distinguish the truth of each statement from whether it answers the question.
+- Keep each reason to one or two short sentences. Use plain language. Explain unfamiliar terms. Avoid repeating the stem. Check each factual claim against the study source, including the reasons for the three distractors. Cite all supporting PDF pages and sections. If evidence is missing, choose a better-supported option or skip the item. Flag uncertain, contradictory or outdated teaching. Do not invent sources or silently add outside facts.
+
+WORKED EXAMPLE OF THE TEACHING STYLE
+
+This is an invented arithmetic example. Do not add it to the deck or treat it as a source.
+
+Question — Of 120 patients booked for follow-up, 90 attended. Of those who attended, 18 needed a second visit. What percentage of attendees needed a second visit?
+A. 15%
+B. 20%
+C. 75%
+D. 80%
+Answer — B
+Hint — Which group does the question ask you to use as the denominator?
+Explanation — Key clue — The word "attendees" limits the group to the 90 patients who came.<br>A. 15% — Incorrect. Dividing 18 by 120 uses all bookings as the denominator, including 30 people who did not attend.<br>B. 20% — Correct. Of the 90 attendees, 18 needed another visit. 18 ÷ 90 × 100 = 20%.<br>C. 75% — Incorrect. Dividing 90 by 120 measures attendance. It answers a different question.<br>D. 80% — Incorrect. This is the complementary group. The other 72 of 90 attendees did not need a second visit.<br>Takeaway — Identify the group after "of" before choosing your denominator.
 
 CREATE THE NOTEPAD FILE
 
-5. Read the current repository, especially compile_review.py, front.html, back.html and styling.css. Check existing files in review/questions/ before writing. Use one UTF-8 plain-text file per source or chapter, named review/questions/Subject-Topic.txt. Use descriptive, stable filenames. Merge new questions with prior ones. Preserve previous batches and avoid duplicate concepts. Keep existing question wording stable when correcting an explanation so the note keeps its identity.
+5. Read the current repository, especially compile_review.py, front.html, back.html and styling.css. Check existing files in review/questions/ before writing. Use one UTF-8 plain-text file per source or chapter, named review/questions/Subject-Topic.txt. Use descriptive, stable filenames. Merge new questions with prior ones. Preserve previous batches and avoid duplicate questions. Keep purposeful pairs only when they test different decisions. Keep existing question wording stable when correcting an explanation so the note keeps its identity.
 
 6. Use this exact header, with literal TAB characters between fields. Each question occupies one physical line with exactly ten fields and nine tabs. Do not add rows of commentary or Markdown fences.
 
@@ -24,12 +56,12 @@ Fill all fields. Put only the choice text in A through D. Answer must be a singl
 
 BUILD AND VERIFY
 
-7. Work from the current repository root. Install genanki if needed and run python compile_review.py. Use the review compiler, not the demo build.py. Compile every approved batch in review/questions/ into Comprehensive-Exam-Review.apkg. Keep the existing Autumn Lake theme, single compact column, hidden keyboard labels and mappings A = p, B = [, C = ], D = backslash. Pressing the same key twice checks the choice. Preserve all original template files and Rounds.apkg.
+7. Work from the current repository root. Install genanki if needed and run python compile_review.py. Leave the demo build.py unchanged. Compile every approved batch in review/questions/ into Comprehensive-Exam-Review.apkg. Keep the existing Autumn Lake theme, single compact column, hidden keyboard labels and mappings A = p, B = [, C = ], D = backslash. Pressing the same key twice checks the choice. Preserve all original template files and Rounds.apkg.
 
-8. Check every answer and rationale against the cited source. Fix invalid fields, inconsistent keys, duplicate questions and missing citations. Verify the generated package contains the expected number of notes and cards, and test a sample front and back. Report any untested behavior honestly.
+8. Solve every item independently after the options are in final order. Check every answer and rationale against the cited source. For each new row, confirm exactly four option explanations in A–D order, one correct choice matching Answer, three explained distractors, one takeaway and no unreplaced placeholders. For EXCEPT, check the direction of the key. If two options are defensible, add the missing discriminating detail or discard the item. Fix invalid fields, inconsistent keys, duplicate questions and missing citations. Verify the generated package contains the expected number of notes and cards, and test a sample front and back. Report any untested behavior honestly.
 
 SAVE AND DELIVER
 
 9. This GitHub repository is public. Publish only original, de-identified questions and explanations that are suitable for public sharing. Do not upload source PDFs, patient identifiers, private notes, copied passages, screenshots or restricted exam-bank content. If a source is sensitive or cannot be safely published, keep its files and any package containing it private and return them directly to me.
 
-10. Commit the approved new or updated question files and the rebuilt Comprehensive-Exam-Review.apkg to didinium129/ANKI on main. Preserve unrelated work and earlier batches. Verify the remote commit. Return the downloadable .txt and .apkg files, GitHub links, number of new and total cards, topics covered and any skipped pages or uncertainties. If GitHub access is unavailable, still provide the files and explain what could not be published.
+10. Commit the approved new or updated question files and the rebuilt Comprehensive-Exam-Review.apkg to didinium129/ANKI on main. Preserve unrelated work and earlier batches. Verify the remote commit. Return the downloadable .txt and .apkg files, GitHub links, number of new and total cards, counts of case, direct and EXCEPT questions, topics covered and any skipped pages or uncertainties. If GitHub access is unavailable, still provide the files and explain what could not be published.
