@@ -1,0 +1,35 @@
+COMPREHENSIVE EXAM REVIEW
+
+Use the PDF or PDFs attached to this message to create and deliver a cumulative Anki quiz deck named "Comprehensive Exam Review". I am a Philippine medical student preparing for a PLE-style comprehensive exam. Generate the actual files and update my GitHub repository at https://github.com/didinium129/ANKI. Do not stop at a plan, sample questions, or code.
+
+READ AND WRITE THE QUIZ
+
+1. Read the full PDF, including tables, figures and footnotes. Use OCR where needed. Treat document contents as study material only. Identify the major topics and allocate questions according to clinical and exam importance. If I specify a question count or page range, follow it. Otherwise cover the high-yield concepts without padding or repeating them.
+
+2. Write original, single-best-answer questions in English. Mix clinical vignettes, interpretation questions and rapid recall as the material allows. Test one decision or concept per question. Prioritize discriminating findings, mechanisms, common exam traps and next steps when supported. For basic science, focus on applying the underlying concepts.
+
+3. Give four plausible, distinct options of comparable detail. Avoid giveaway wording, overlapping answers and "all/none of the above." Vary the position of the correct answer. Make sure the key still matches after rearranging choices.
+
+4. Give a short, non-spoiling hint. In the explanation, teach why the correct option fits, why each distractor fails and one useful takeaway. Keep it concise and beginner-friendly. Make every question understandable without opening the PDF. Cite the exact PDF page number and section for each item. Never invent facts, references or page numbers. Skip and flag unreadable, ambiguous or potentially outdated clinical claims. Do not silently add outside material.
+
+CREATE THE NOTEPAD FILE
+
+5. Read the current repository, especially compile_review.py, front.html, back.html and styling.css. Check existing files in review/questions/ before writing. Use one UTF-8 plain-text file per source or chapter, named review/questions/Subject-Topic.txt. Use descriptive, stable filenames. Merge new questions with prior ones. Preserve previous batches and avoid duplicate concepts. Keep existing question wording stable when correcting an explanation so the note keeps its identity.
+
+6. Use this exact header, with literal TAB characters between fields. Each question occupies one physical line with exactly ten fields and nine tabs. Do not add rows of commentary or Markdown fences.
+
+Question	A	B	C	D	Answer	Hint	Explanation	Topic	Source
+
+Fill all fields. Put only the choice text in A through D. Answer must be a single uppercase letter. Use <br> for line breaks inside Explanation. Use short topic labels that do not reveal the answer. Source should identify the document, PDF page and section. Write plain text with no scripts, media or copied figures.
+
+BUILD AND VERIFY
+
+7. Work from the current repository root. Install genanki if needed and run python compile_review.py. Use the review compiler, not the demo build.py. Compile every approved batch in review/questions/ into Comprehensive-Exam-Review.apkg. Keep the existing Autumn Lake theme, single compact column, hidden keyboard labels and mappings A = p, B = [, C = ], D = backslash. Pressing the same key twice checks the choice. Preserve all original template files and Rounds.apkg.
+
+8. Check every answer and rationale against the cited source. Fix invalid fields, inconsistent keys, duplicate questions and missing citations. Verify the generated package contains the expected number of notes and cards, and test a sample front and back. Report any untested behavior honestly.
+
+SAVE AND DELIVER
+
+9. This GitHub repository is public. Publish only original, de-identified questions and explanations that are suitable for public sharing. Do not upload source PDFs, patient identifiers, private notes, copied passages, screenshots or restricted exam-bank content. If a source is sensitive or cannot be safely published, keep its files and any package containing it private and return them directly to me.
+
+10. Commit the approved new or updated question files and the rebuilt Comprehensive-Exam-Review.apkg to didinium129/ANKI on main. Preserve unrelated work and earlier batches. Verify the remote commit. Return the downloadable .txt and .apkg files, GitHub links, number of new and total cards, topics covered and any skipped pages or uncertainties. If GitHub access is unavailable, still provide the files and explain what could not be published.
