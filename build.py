@@ -7,11 +7,11 @@ def read(name):
     return (base / name).read_text(encoding='utf-8')
 
 fields = 'Question A B C D Answer Hint Explanation Topic Source'.split()
-model = genanki.Model(1893743251, 'Rounds | MCQ + Recall',
+model = genanki.Model(1893743261, 'Rounds | Autumn Lake',
     fields=[dict(name=f) for f in fields],
     templates=[dict(name='Review', qfmt=read('front.html'), afmt=read('back.html'))],
     css=read('styling.css'))
-deck = genanki.Deck(1893743252, 'Rounds Starter')
+deck = genanki.Deck(1893743262, 'Rounds – Autumn Lake')
 examples = [
     ['A study enrolled 80 participants. Of these, 20 completed all visits. What percentage completed the study?',
      '15%', '20%', '25%', '40%', 'C', 'What fraction of 80 is 20?',
@@ -21,5 +21,5 @@ examples = [
      '', '', '', '', 'The third observation.', 'Count from each end.',
      'Two values fall below the third observation and two fall above it.', 'Biostatistics', '']]
 for i, row in enumerate(examples):
-    deck.add_note(genanki.Note(model=model, fields=row, guid=genanki.guid_for('rounds-demo-v1', i)))
+    deck.add_note(genanki.Note(model=model, fields=row, guid=genanki.guid_for('rounds-autumn-v1', i)))
 genanki.Package(deck).write_to_file(str(base / 'Rounds.apkg'))

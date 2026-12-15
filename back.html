@@ -1,5 +1,7 @@
-<section class="rounds" id="rounds-back">
-  <header>Rounds <span>{{#Topic}}{{Topic}}{{/Topic}}{{^Topic}}Recall{{/Topic}}</span></header>
+<section class="rounds" id="rounds-back" data-step="review">
+  <header><strong>Autumn Lake</strong>
+    {{#A}}<div class="steps"><i>Pick</i><i>Check</i><i>Review</i></div>{{/A}}
+    <span>{{#Topic}}{{Topic}}{{/Topic}}{{^Topic}}Recall{{/Topic}}</span></header>
   <div class="stem">{{Question}}</div>
   <div id="answer" class="solution">
     <small>Answer</small>
@@ -18,10 +20,15 @@
   {{#Explanation}}<div class="why"><small>Why</small>{{Explanation}}</div>{{/Explanation}}
   {{#Source}}<details><summary>Source</summary>{{Source}}</details>{{/Source}}
 </section>
-{{#A}}
 <script>
 (function () {
+  if (window.roundsKeyHandler) {
+    window.removeEventListener("keydown", window.roundsKeyHandler, true);
+    window.roundsKeyHandler = null;
+  }
   var root = document.getElementById("rounds-back");
+  if (!root) return;
+  if (root.querySelector(".stem").textContent.length > 145) root.classList.add("long");
   var value = root.querySelector(".value");
   var key = value.textContent.trim().toUpperCase();
   root.querySelectorAll("[data-key]").forEach(function (option) {
@@ -33,4 +40,3 @@
   });
 })();
 </script>
-{{/A}}

@@ -1,14 +1,28 @@
-# Rounds · Quiet Lake
+# Rounds · Autumn Lake
 
-![Quiet Lake card with a selected choice](preview.webp)
+![Autumn Lake card with a selected choice](preview.webp)
 
-[Download Rounds.apkg](https://github.com/didinium129/ANKI/raw/refs/heads/main/Rounds.apkg) and import it in Anki via **File → Import**. Open **Rounds Starter** to try two biostatistics cards. To write your own, click **Add**, choose **Rounds | MCQ + Recall**, then choose your own deck. No add-on or internet connection is needed for review.
+[Download Rounds.apkg](https://github.com/didinium129/ANKI/raw/refs/heads/main/Rounds.apkg) and import it in Anki via **File → Import**. Open **Rounds – Autumn Lake** to try two biostatistics cards. To write your own, click **Add**, choose **Rounds | Autumn Lake**, then choose your own deck. No add-on or internet connection is needed for review.
 
-## Updating an existing Rounds note type
+## Play a round
 
-Reimporting the package can leave the old styling in place. In Anki Desktop, go to **Tools → Manage Note Types → Rounds | MCQ + Recall → Cards → Styling**. Save a copy of your old CSS if you customized it. Replace the Styling tab with all of [styling.css](styling.css) using GitHub's copy raw file button, then save. This applies to every card using this note type. Leave both templates and all fields unchanged.
+Use the shortcut printed on each answer tile or tap the tile. On a standard US keyboard the four keys sit together on the right side.
 
-The illustration is embedded in the long last line of the CSS. Copy that line too. The theme includes a night palette and switches to a single column on narrow screens.
+| Choice | A | B | C | D |
+| --- | --- | --- | --- | --- |
+| Key | `P` | `[` | `]` | `\` |
+
+1. Press a key once to select. Gold shows your pick. Choose another key to change it.
+2. Press the same key again or click **Check choice**. Green with a check marks the answer. A wrong pick turns red. The stars celebrate a correct pick.
+3. Use Anki’s **Show Answer** to see the explanation and rate yourself as usual. You can also flip directly without checking.
+
+Only unmodified shortcut keys are handled. Holding a key does not submit. The shortcuts are inactive on the back and on free recall cards. If another app or add-on captures a shortcut, click or tap the choice. This game does not save a separate score or assign grades.
+
+Short choices line up in keyboard order on wide screens. Longer answers use two columns or a stacked layout. Narrow screens use one column. Select **Hint** when you need a clue. For free recall, think of the answer before flipping.
+
+## Already using Quiet Lake?
+
+Autumn Lake installs alongside the previous version as a separate note type with the same ten fields and its own two demo notes. Existing cards keep their theme. To update the previous note type in place, save a copy of any customizations and replace all three tabs under **Tools → Manage Note Types → Rounds | MCQ + Recall → Cards** with the files listed below. This affects every card using that note type. Include the full last line of the CSS for the offline illustration.
 
 ## Fields in order
 
@@ -27,13 +41,9 @@ The illustration is embedded in the long last line of the CSS. Copy that line to
 
 Only Question and Answer are always required. For MCQs fill A and B, optionally C and D, and put just the correct letter in Answer. Leave unused fields completely empty. Use the Explanation field for reasoning and why other choices are wrong.
 
-## Reviewing
-
-Tap a choice, change it if needed, and tap **Check choice**. Green marks the correct option. Red marks an incorrect selection. **Show Answer** opens the full answer and explanation. Expand **Review options** or **Source** as needed. Rate yourself with Anki's usual buttons. Checking a choice does not record a grade or save the selection. For free recall, try answering aloud before revealing the back.
-
 ## Manual setup in Anki Desktop
 
-Skip this if you imported the package. In **Tools → Manage Note Types → Add**, clone Basic, name it Rounds, then open **Fields**. Rename Front to Question and Back to Answer. Add the remaining fields and reposition them in the order above. Open **Cards** and replace the entire contents of each tab with the corresponding file. Use GitHub's copy raw file button.
+Skip this if you imported the package. In **Tools → Manage Note Types → Add**, clone Basic, name it Rounds | Autumn Lake, then open **Fields**. Rename Front to Question and Back to Answer. Add the remaining fields and reposition them in the order above. Open **Cards** and replace the entire contents of each tab with the corresponding file. Use GitHub's copy raw file button.
 
 | Tab | File |
 | --- | --- |
