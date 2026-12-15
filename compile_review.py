@@ -1,6 +1,8 @@
 """Build the cumulative review deck. Run python -m pip install genanki first."""
 from pathlib import Path
 import argparse
+import hashlib
+import json
 import html
 import re
 import tempfile
@@ -86,13 +88,22 @@ def build(directory, output):
         templates=[dict(name="Review", qfmt=read("front.html"), afmt=read("back.html"))],
         css=read("styling.css") + COMPACT)
     deck = genanki.Deck(DECK_ID, NAME)
+    # Retain scheduled notes when a previously released question is rewritten.
+    id_file = ROOT / "review" / "note_ids.json"
+    saved_ids = json.loads(id_file.read_text(encoding="utf-8")) if id_file.exists() else {}
+    seen_guids = set()
     count = 0
     for batch, identity, row in questions(directory):
         tag = re.sub(r"[^\w-]+", "_", batch).strip("_") or "Review"
+        digest = hashlib.sha256(normalize(row[0]).encode("utf-8")).hexdigest()
+        guid = saved_ids.get(digest, genanki.guid_for("compre-review-v1", identity))
+        if guid in seen_guids:
+            raise ValueError(f"Duplicate note identity in {batch}")
+        seen_guids.add(guid)
         deck.add_note(genanki.Note(
             model=model, fields=[markup(v) for v in row],
             tags=["Compre::" + tag],
-            guid=genanki.guid_for("compre-review-v1", identity)))
+            guid=guid))
         count += 1
     if not count:
         raise ValueError(f"No question files found in {directory}")
