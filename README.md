@@ -1,6 +1,14 @@
-# Rounds · MCQ + Recall
+# Rounds · Quiet Lake
+
+![Quiet Lake card with a selected choice](preview.webp)
 
 [Download Rounds.apkg](https://github.com/didinium129/ANKI/raw/refs/heads/main/Rounds.apkg) and import it in Anki via **File → Import**. Open **Rounds Starter** to try two biostatistics cards. To write your own, click **Add**, choose **Rounds | MCQ + Recall**, then choose your own deck. No add-on or internet connection is needed for review.
+
+## Updating an existing Rounds note type
+
+Reimporting the package can leave the old styling in place. In Anki Desktop, go to **Tools → Manage Note Types → Rounds | MCQ + Recall → Cards → Styling**. Save a copy of your old CSS if you customized it. Replace the Styling tab with all of [styling.css](styling.css) using GitHub's copy raw file button, then save. This applies to every card using this note type. Leave both templates and all fields unchanged.
+
+The illustration is embedded in the long last line of the CSS. Copy that line too. The theme includes a night palette and switches to a single column on narrow screens.
 
 ## Fields in order
 
