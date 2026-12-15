@@ -18,11 +18,11 @@ Tap an answer or use the keyboard shortcuts below. Shortcut labels stay hidden o
 
 Only unmodified shortcut keys are handled. Holding a key does not submit. The shortcuts are inactive on the back and on free recall cards. If another app or add-on captures a shortcut, click or tap the choice. This game does not save a separate score or assign grades.
 
-Answers appear in a single column on every screen size. Select **Hint** when you need a clue. For free recall, think of the answer before flipping.
+Short choices share a compact 320 px column. Long choices expand the column up to 560 px, then wrap. Both widths shrink to fit smaller screens. Select **Hint** when you need a clue. For free recall, think of the answer before flipping.
 
 ## Updating Autumn Lake
 
-In Anki Desktop, open **Tools → Manage Note Types → Rounds | Autumn Lake → Cards**. Replace only **Front Template** with the entire contents of [front.html](front.html) and save. Leave the back, styling and fields unchanged.
+In Anki Desktop, open **Tools → Manage Note Types → Rounds | Autumn Lake → Cards**. For the compact answer bars, replace **Styling** with all of [styling.css](styling.css), including the last line, and save. If your version still displays shortcut labels, also replace **Front Template** with [front.html](front.html). Leave the back and fields unchanged.
 
 ## Already using Quiet Lake?
 
